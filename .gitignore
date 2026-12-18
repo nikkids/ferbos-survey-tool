@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+**/.idea/
+*.iml
+*.log
+*.swp
+
+# Environment & Secrets
+.env
+**/.env
+
+# Flutter / Dart build outputs
+**/build/
+**/.gradle/
+**/.dart_tool/
+**/.pub/
+**/.pub-cache/
+**/.flutter-plugins-dependencies
+**/ios/Pods/
+**/macos/Pods/
+**/ios/Flutter/.last_build_id
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+*.apk
+*.ipa
